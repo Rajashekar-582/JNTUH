@@ -21,7 +21,7 @@ Learning / student-era project kept as a record of hands-on practice; not active
 
 ## Author
 
-**Rajashekar Nerella** — Data Engineer, Quadrant Technologies, Hyderabad
+**Rajashekar Nerella** — Data Engineer, Hyderabad
 
 - Portfolio: https://rajashekar-582.github.io/nerella/
 - LinkedIn: https://www.linkedin.com/in/nerellarajashekar/
